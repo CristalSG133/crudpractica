@@ -1,0 +1,6 @@
+com\view\Mysql.class
+com\data\conexion.class
+com\data\PersonalDAO.class
+com\view\FramePersonal$1.class
+com\modelo\Personal.class
+com\view\FramePersonal.class
